@@ -1,0 +1,9 @@
+<!-- A placeholder to allow defining custom metadata -->
+{% if jekyll.environment == 'production' and site.adsense.client_id and site.adsense.client_id != empty %}
+  <meta name="google-adsense-account" content="{{ site.adsense.client_id }}">
+  <script
+    async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense.client_id }}"
+    crossorigin="anonymous"
+  ></script>
+{% endif %}

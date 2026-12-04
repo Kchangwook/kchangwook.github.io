@@ -78,6 +78,10 @@ analytics:
 pageviews:
   provider: # now only supports 'goatcounter'
 
+# Google AdSense
+adsense:
+  client_id: ca-pub-1649573199465886
+
 # Prefer color scheme setting.
 #
 # Note: Keep empty will follow the system prefer color by default,
