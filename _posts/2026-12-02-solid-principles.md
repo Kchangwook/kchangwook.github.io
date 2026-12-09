@@ -2,7 +2,7 @@
 title: 객체지향 프로그래밍 5원칙 (SOLID)
 description: 객체지향 설계 5원칙인 SOLID(SRP, OCP, LSP, ISP, DIP)의 개념, Java 코드 예시(적용 전후 비교), 원칙 간 관계, 그리고 실무 적용 시 주의사항을 정리합니다.
 date: 2026-12-02 11:27:00 +0900
-categories: [OOP]
+categories: [기타]
 tags: [solid, oop, srp, ocp, lsp, isp, dip, design-principle, architecture]
 ---
 
