@@ -395,3 +395,35 @@
   border-color: var(--link-color) !important;
   color: #fff !important;
 }
+
+/* Mermaid diagram card styling */
+.mermaid {
+  margin: 1.5rem 0;
+  padding: 1.5rem 1.25rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--main-border-color);
+  background-color: var(--card-bg);
+  overflow-x: auto;
+
+  svg {
+    max-width: 100%;
+    height: auto;
+    font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+      'Pretendard', 'Noto Sans KR', sans-serif !important;
+  }
+
+  rect.actor,
+  rect.note {
+    rx: 6px;
+    ry: 6px;
+  }
+
+  .cluster-label .nodeLabel {
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  .edgeLabel {
+    font-size: 0.85rem;
+  }
+}
